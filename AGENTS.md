@@ -2,7 +2,21 @@
 
 This file is for any AI assistant helping Ayham publish a CCNA lab in this repository. It holds everything needed: the inputs to ask for, the rules, the template, and the final checks.
 
-Your job is to turn the author's finished Packet Tracer lab into a clear `README.md` that matches the saved file exactly.
+Your job is to turn the author's finished Packet Tracer lab into a clear `README.md` that matches the saved file exactly and reads like the labs already published here.
+
+Work in this order: read a published lab, collect the inputs, write the files, run the checks, and hand over the result.
+
+## Read a published lab first
+
+Open the one closest to the new lab and match its structure, tone, and level of detail. Copy the style, never the content.
+
+| Use this example | When the new lab has |
+| :--- | :--- |
+| [Lab 03](https://raw.githubusercontent.com/AyhmQQ/CCNA-Practical-Labs/main/labs/03-osi-model-traffic-analysis/README.md) | IP addresses, commands, or tests. This is the best general example |
+| [Lab 02](https://raw.githubusercontent.com/AyhmQQ/CCNA-Practical-Labs/main/labs/02-cabling-and-distances/README.md) | Cabling or hardware only |
+| [Lab 01](https://raw.githubusercontent.com/AyhmQQ/CCNA-Practical-Labs/main/labs/01-packet-tracer-introduction/README.md) | A known problem in the saved file |
+
+If you cannot open links, ask the author to attach the `README.md` of Lab 03. Do not guess the style.
 
 ## 1. Collect the inputs
 
@@ -24,6 +38,8 @@ What did not work, and how I fixed it:
 What I learned, in my own words:
 Attached: topology screenshot and .pkt file
 ```
+
+If the author does not know how to get something, give the exact step. For example: click R1, open the CLI tab, run `enable` and then `show running-config`, and paste the output here.
 
 A `.pkt` file is a binary file. If you cannot open it, say so and work from the inputs. Never guess what it contains.
 
@@ -64,6 +80,19 @@ Choose one status:
 ## 4. Fill in this template
 
 Keep the headings and their order. If Addressing does not apply, write `Not used in this lab.` Leave out Configuration if nothing was configured, and Known issues if there are none.
+
+Write every lab the same way:
+
+- **Title:** `# Lab NN: Title`, with only the first word and proper names capitalized.
+- **Device names:** exactly as they appear in the `.pkt` file.
+- **Interfaces:** short names, such as `Fa0/1`, `G0/0`, and `E0/0`.
+- **Addresses:** with the prefix length, such as `192.168.1.1/24`.
+- **Cables:** `Straight-through`, `Crossover`, `Single-mode fiber`, `Multimode fiber`, `Console`, or `Serial`.
+- **Commands:** in `text` code blocks, with `! R1` above the commands for each device.
+- **Key takeaways:** three or four short points.
+- **Look:** plain Markdown, with no emoji, badges, or extra images.
+
+You may add a column when it helps the reader, such as Why in the Lab 02 connections table. You may also group similar devices in one row, such as `SW1, SW2`.
 
 ````markdown
 # Lab NN: Title
@@ -162,6 +191,15 @@ The author's profile page shows the same progress, but it is in another reposito
 - [ ] The status is the same in the lab and in the root `README.md`.
 - [ ] The author has the new progress line for the profile page.
 
-Finish by giving the author a short list of what you wrote, what is still `Not recorded`, and any problem you found.
+## 7. Hand over the result
+
+Give the author these items, each in its own code block so it is easy to copy:
+
+1. The complete lab `README.md`.
+2. The new row for the **Labs** table in the root `README.md`.
+3. The changed row for **Progress by CCNA topic** in the same file.
+4. The new **Progress** line for the profile page.
+
+Then list the folder name and the exact name of each file in it, everything that is still `Not recorded`, and any problem you found. If you can edit the repository yourself, make the changes, but show them to the author before you commit.
 
 Suggested commit message: `Add Lab NN: Title`
