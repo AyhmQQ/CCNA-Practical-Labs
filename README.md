@@ -1,44 +1,58 @@
 # CCNA Practical Labs
-**Networking fieldnotes · Cisco Packet Tracer · Learning in progress**
 
-A growing collection of practical labs from my CCNA studies. I am **Ayham Alderbashi**, a cybersecurity student at Zarqa University, building my foundations in networking and network security.
+<img src="./assets/header.svg" alt="CCNA Practical Labs, hands-on with Cisco Packet Tracer. Packets travel through an Ethernet cable into an RJ-45 plug." width="100%">
 
-This repository documents my learning; I am currently preparing for the CCNA.
+Hands-on Cisco Packet Tracer labs from my CCNA 200-301 studies, one folder per lab.
 
-## Lab index
+I am **Ayham Alderbashi**, a cybersecurity student at Zarqa University. I am studying for the CCNA, then the CCNP, and working toward using AI for network security. Each lab here shows what I built, how it is configured, and how to check it yourself.
 
-| Lab | Focus | Materials |
-| :--- | :--- | :--- |
-| [01 — Packet Tracer introduction](./Lab_01_Packet_Tracer_Introduction/) | Device placement, naming, and a basic multi-site topology | Notes · topology · Packet Tracer file |
-| [02 — Cabling and distances](./Lab_02_Cabling_and_Distances/) | Manual copper cable selection and fiber scenarios | Notes · topology · Packet Tracer file |
-| [03 — OSI model traffic analysis](./Lab_03_OSI_Model_Traffic_Analysis/) | Simulation Mode, protocol inspection, and encapsulation | Notes · topology · Packet Tracer file |
+## Labs
 
-## Explore a lab
+| # | Lab | What it practises | Status |
+| :--- | :--- | :--- | :--- |
+| 01 | [Packet Tracer introduction](./labs/01-packet-tracer-introduction/) | Placing, naming, and cabling devices in a two-branch network | Needs fix |
+| 02 | [Cabling and distances](./labs/02-cabling-and-distances/) | Choosing straight-through, crossover, and fiber cables | Documented |
+| 03 | [OSI model traffic analysis](./labs/03-osi-model-traffic-analysis/) | Reading STP, OSPF, and DHCP traffic layer by layer | Documented |
 
-1. Open a lab above and read its objective and topology.
-2. Download its `lab_file.pkt` file and open it in Cisco Packet Tracer.
-3. Compare the workspace with `topology.png`.
-4. Follow the documented steps and use the review checklist to inspect your own results.
-5. Save a separate copy if you want to experiment.
+**Status:** *Documented* means the notes match the saved file. *Verified* means recorded test results are included too. *Needs fix* means the saved file has a known problem, described in the lab.
 
-The Packet Tracer version used to create these files has not yet been recorded. If a file does not open, note your version and the error when reporting the issue.
+## Progress by CCNA topic
 
-## What each folder contains
-
-| File | Purpose |
+| Topic | Labs |
 | :--- | :--- |
-| `README.md` | Objective, topology, learning notes, and review checklist |
-| `topology.png` | Preview of the lab topology |
-| `lab_file.pkt` | Downloadable Cisco Packet Tracer workspace |
+| Network fundamentals | 01, 02, 03 |
+| Network access | Not started |
+| IP connectivity | Not started |
+| IP services | Not started |
+| Security fundamentals | Not started |
+| Automation and programmability | Not started |
 
-The review checklists describe what to inspect; they are not automated test results.
+## Open a lab
 
-## Learning context
+1. Open a lab folder and read its `README.md`.
+2. Download the `.pkt` file and open it in Cisco Packet Tracer 9.0.0 or later. The current files were saved with 9.0.0.0810.
+3. Follow the steps, then compare your results with the verification table.
 
-These are personal practice notes from my CCNA coursework. The collection grows as I complete more labs; it does not yet cover the entire exam curriculum.
+## Repository structure
+
+```text
+CCNA-Practical-Labs/
+├── README.md              Start here: lab list and progress
+├── AGENTS.md              Rules and template for adding a lab with an AI assistant
+├── assets/                Banner image for this page
+└── labs/
+    └── NN-short-name/
+        ├── README.md         Objective, topology, steps, verification
+        ├── topology.png      Screenshot of the topology
+        └── NN-short-name.pkt Packet Tracer file
+```
+
+## Credits
+
+The lab scenarios come from the free CCNA course by [Jeremy's IT Lab](https://youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ), which also provides starting lab files. The notes in this repository are my own study documentation and are not affiliated with the course or with Cisco.
 
 ## Feedback
 
-Found an unclear step or a documentation error? Open an issue with the lab name, expected behavior, actual behavior, and your Packet Tracer version. Suggestions that make the explanations easier to follow are welcome.
+Found a mistake or an unclear step? Open an issue with the lab number, what you expected, and what happened.
 
-**[GitHub profile](https://github.com/AyhmQQ) · [LinkedIn](https://www.linkedin.com/in/ayhmqq/)**
+[GitHub profile](https://github.com/AyhmQQ) · [LinkedIn](https://www.linkedin.com/in/ayhmqq/)
