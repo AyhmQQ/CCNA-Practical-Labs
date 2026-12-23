@@ -73,7 +73,7 @@ The distances are part of the scenario and are written as labels in the file.
 
 ## Steps
 
-1. Add a copper or fiber module to each empty router and switch, to match its links.
+1. Check the modules on each router and switch. The devices in the file already have the copper and fiber ports they need. If you build the lab from scratch, add those modules first, with the device powered off.
 2. Connect hosts to switches, and routers to switches, with straight-through cables.
 3. Connect switches to each other with crossover cables.
 4. Connect R1 to R2 with a crossover cable, because 50 m is within copper's 100 m limit.
