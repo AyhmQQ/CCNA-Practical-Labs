@@ -13,6 +13,7 @@ I am **Ayham Alderbashi**, a cybersecurity student at Zarqa University. I am stu
 | 01 | [Packet Tracer introduction](./labs/01-packet-tracer-introduction/) | Placing, naming, and cabling devices in a two-branch network | Needs fix |
 | 02 | [Cabling and distances](./labs/02-cabling-and-distances/) | Choosing straight-through, crossover, and fiber cables | Documented |
 | 03 | [OSI model traffic analysis](./labs/03-osi-model-traffic-analysis/) | Reading STP, OSPF, and DHCP traffic layer by layer | Documented |
+| 04 | [Basic device security](./labs/04-basic-device-security/) | Setting a router hostname and enable passwords, and how IOS stores them | Documented |
 
 **Status:** *Documented* means the notes match the saved file. *Verified* means recorded test results are included too. *Needs fix* means the saved file has a known problem, described in the lab.
 
@@ -24,13 +25,13 @@ I am **Ayham Alderbashi**, a cybersecurity student at Zarqa University. I am stu
 | Network access | Not started |
 | IP connectivity | Not started |
 | IP services | Not started |
-| Security fundamentals | Not started |
+| Security fundamentals | 04 |
 | Automation and programmability | Not started |
 
 ## Open a lab
 
 1. Open a lab folder and read its `README.md`.
-2. Download the `.pkt` file and open it in Cisco Packet Tracer 9.0.0 or later. The current files were saved with 9.0.0.0810.
+2. Download the `.pkt` file and open it in Cisco Packet Tracer 9.2.0 or later. Labs 01 to 03 were saved with 9.0.0.0810, and Lab 04 with 9.2.0.0470.
 3. Follow the steps, then compare your results with the verification table.
 
 ## Repository structure
