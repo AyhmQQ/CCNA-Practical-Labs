@@ -172,13 +172,13 @@ In the root `README.md`:
 
 Use one of these topics: Network fundamentals, Network access, IP connectivity, IP services, Security fundamentals, Automation and programmability.
 
-The author's profile page shows the same progress, but it is in another repository (`AyhmQQ/AyhmQQ`). Give the author this line, filled in, to paste over the old one in that `README.md`:
+The author's profile page links to every lab, but it is in another repository (`AyhmQQ/AyhmQQ`). Give the author this line, filled in, to add at the end of the **Open a CCNA lab** list in that `README.md`:
 
 ```markdown
-**Progress:** N labs so far. Latest topic: TOPIC.
+- [Title](https://github.com/AyhmQQ/CCNA-Practical-Labs/tree/main/labs/NN-short-name): what the lab practises.
 ```
 
-`N` is the number of rows in the **Labs** table, and `TOPIC` is the main idea of the newest lab.
+Use the full link, because the profile page is in a different repository. Write the description in a few words, starting with a lowercase letter and ending with a period.
 
 ## 6. Check before you finish
 
@@ -189,7 +189,7 @@ The author's profile page shows the same progress, but it is in another reposito
 - [ ] No example values from the template are left.
 - [ ] Every recorded result came from the author.
 - [ ] The status is the same in the lab and in the root `README.md`.
-- [ ] The author has the new progress line for the profile page.
+- [ ] The author has the new lab line for the profile page.
 
 ## 7. Hand over the result
 
@@ -198,7 +198,7 @@ Give the author these items, each in its own code block so it is easy to copy:
 1. The complete lab `README.md`.
 2. The new row for the **Labs** table in the root `README.md`.
 3. The changed row for **Progress by CCNA topic** in the same file.
-4. The new **Progress** line for the profile page.
+4. The new line for the **Open a CCNA lab** list on the profile page.
 
 Then list the folder name and the exact name of each file in it, everything that is still `Not recorded`, and any problem you found. If you can edit the repository yourself, make the changes, but show them to the author before you commit.
 
