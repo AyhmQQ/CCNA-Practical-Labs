@@ -4,7 +4,7 @@
 
 | Topic | Course lessons | Packet Tracer | Status |
 | :--- | :--- | :--- | :--- |
-| Network fundamentals | [Day 5: Ethernet LAN switching, part 1](https://www.youtube.com/watch?v=u2n762WG0Vo) and [Day 6: Ethernet LAN switching, part 2](https://www.youtube.com/watch?v=5q1pqdmdPjo) | 9.2.0.0470 | Documented |
+| Network fundamentals | [Day 5: Ethernet LAN switching, part 1](https://www.youtube.com/watch?v=u2n762WG0Vo) and [Day 6: Ethernet LAN switching, part 2](https://www.youtube.com/watch?v=5q1pqdmdPjo) | 9.2.0.0470 | Verified |
 
 ## Objective
 
@@ -139,9 +139,9 @@ The Day 6 lecture also shows how to clear one address or one interface on real C
 | `ping 192.168.1.3` from PC1 | Replies after ARP finishes | Works after ARP |
 | `ping 192.168.1.4` from PC2 | Replies after ARP finishes | Works after ARP |
 | Traffic after the switches learn the addresses | Unicast, with no flooding | Unicast, with no flooding |
-| `show mac address-table` on SW1 | PC1 on Fa0/1, PC2 on Fa0/2, PC3 and PC4 on G0/1 | Output not recorded |
-| `show mac address-table` on SW2 | PC3 on Fa0/1, PC4 on Fa0/2, PC1 and PC2 on G0/1 | Output not recorded |
-| `clear mac address-table dynamic` on SW1 and SW2 | All dynamic addresses removed | All dynamic addresses removed |
+| `show mac address-table` on SW1 | PC1 on Fa0/1, PC2 on Fa0/2, PC3 and PC4 on G0/1 | All learned MAC addresses shown, each with its interface |
+| `show mac address-table` on SW2 | PC3 on Fa0/1, PC4 on Fa0/2, PC1 and PC2 on G0/1 | All learned MAC addresses shown, each with its interface |
+| `clear mac address-table dynamic` on SW1 and SW2 | All dynamic addresses removed | The table is empty |
 | Clearing one interface only | Works on real Cisco IOS | Not available in Packet Tracer |
 
 The `.pkt` file does not keep the MAC address tables, so the switches learn the addresses again each time you open the lab.
