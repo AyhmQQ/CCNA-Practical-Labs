@@ -14,7 +14,7 @@ I am **Ayham Alderbashi**, a cybersecurity student at Zarqa University. I am stu
 | 02 | [Cabling and distances](./labs/02-cabling-and-distances/) | Choosing straight-through, crossover, and fiber cables | Documented |
 | 03 | [OSI model traffic analysis](./labs/03-osi-model-traffic-analysis/) | Reading STP, OSPF, and DHCP traffic layer by layer | Documented |
 | 04 | [Basic device security](./labs/04-basic-device-security/) | Setting a router hostname and enable passwords, and how IOS stores them | Documented |
-| 05 | [Ethernet LAN switching](./labs/05-ethernet-lan-switching/) | Using ping and ARP to see how switches learn, flood, and clear MAC addresses | Documented |
+| 05 | [Ethernet LAN switching](./labs/05-ethernet-lan-switching/) | Using ping and ARP to see how switches learn, flood, and clear MAC addresses | Verified |
 
 **Status:** *Documented* means the notes match the saved file. *Verified* means recorded test results are included too. *Needs fix* means the saved file has a known problem, described in the lab.
 
